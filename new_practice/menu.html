@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Menu</title>
+  <!-- Bootstrap CSS (for layout and tabs) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+  <!-- Navigation (Navbar with link back to Home and Menu only) -->
+  <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand">
+        <img src="https://png.pngtree.com/template/20200704/ourmid/pngtree-restaurant-logo-design-vector-template-image_388753.jpg"
+          alt="Restaurant Logo" width="50" height="50" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Menu Section with Outer Tabs -->
+  <section id="menu" class="container my-5">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <ul class="nav nav-tabs justify-content-center" id="menuTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="ala-carte-tab" data-bs-toggle="tab" data-bs-target="#ala-carte"
+          type="button" role="tab" aria-controls="ala-carte" aria-selected="true">
+          <p style="color:black">A la Carte</p>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="seasonal-tab" data-bs-toggle="tab" data-bs-target="#seasonal" type="button"
+          role="tab" aria-controls="seasonal" aria-selected="false">
+          <p style="color:black"> Seasonal</p>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="appetizers-tab" data-bs-toggle="tab" data-bs-target="#appetizers" type="button"
+          role="tab" aria-controls="appetizers" aria-selected="false">
+          <p style="color:black"> Appetizers</p>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="southindian-tab" data-bs-toggle="tab" data-bs-target="#southindian" type="button"
+          role="tab" aria-controls="southindian" aria-selected="false">
+          <p style="color:black">South Indian Dish</p>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="dessert-tab" data-bs-toggle="tab" data-bs-target="#dessert" type="button"
+          role="tab" aria-controls="dessert" aria-selected="false">
+          <p style="color:black">Dessert</p>
+        </button>
+      </li>
+
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="North indian Dish" data-bs-toggle="tab" data-bs-target="#dessert" type="button"
+          role="tab" aria-controls="dessert" aria-selected="false">
+          <p style="color:black">North indian Dish</p>
+        </button>
+      </li>
+    </ul>
+    <div class="tab-content" id="menuTabContent">
+      <!-- A la Carte Tab Pane (9 items) -->
+      <div class="tab-pane fade show active" id="ala-carte" role="tabpanel" aria-labelledby="ala-carte-tab">
+        <div class="row my-4">
+            <!-- Item 1: Grilled Salmon -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://www.dinneratthezoo.com/wp-content/uploads/2019/05/grilled-salmon-final-2.jpg" class="card-img-top" alt="Grilled Salmon" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Grilled Salmon</h5>
+                        <p class="card-text text-danger">Fresh salmon grilled to perfection with seasonal vegetables.</p>
+                        <p class="card-text text-success">Price: ₹399</p>
+                        <button class="btn btn-add" onclick="addToCart('Grilled Salmon')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 2: Roasted Chicken -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ99lxJBgX_gPb7aqXV1sIdgHcwsrwbSx-nm0twOjesO7SJaPTCjK53Dr6n28qMJx2YoEA&usqp=CAU" class="card-img-top" alt="Roasted Chicken" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Roasted Chicken</h5>
+                        <p class="card-text text-danger">Crispy roasted chicken served with mashed potatoes.</p>
+                        <p class="card-text text-success">Price: ₹350</p>
+                        <button class="btn btn-add" onclick="addToCart('Roasted Chicken')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 3: Vegetarian Pasta -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSjgDF6D5TJyThkqBaDWTXRz3-QNc11YbSQg&s" class="card-img-top" alt="Vegetarian Pasta" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Vegetarian Pasta</h5>
+                        <p class="card-text text-danger">Pasta tossed in a light tomato sauce with fresh veggies.</p>
+                        <p class="card-text text-success">Price: ₹299</p>
+                        <button class="btn btn-add" onclick="addToCart('Vegetarian Pasta')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 4: Beef Steak -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN9CLC-79KxxUgmbhkp3BpETCt9DBoZnm8wA&s" class="card-img-top" alt="Beef Steak" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Beef Steak</h5>
+                        <p class="card-text text-danger">Juicy beef steak cooked to your preference.</p>
+                        <p class="card-text text-success">Price: ₹399</p>
+                        <button class="btn btn-add" onclick="addToCart('Beef Steak')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 5: Shrimp Scampi -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj1cSEBlL1LbD3U9vgR0G8NuAWtUSf1iB0tg&s" class="card-img-top" alt="Shrimp Scampi" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Shrimp Scampi</h5>
+                        <p class="card-text text-danger">Succulent shrimp in garlic butter sauce over pasta.</p>
+                        <p class="card-text text-success">Price: ₹375</p>
+                        <button class="btn btn-add" onclick="addToCart('Shrimp Scampi')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 6: Lamb Chops -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://sinfullyspicy.com/wp-content/uploads/2024/04/1200-by-1200-images-3.jpg" class="card-img-top" alt="Lamb Chops" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Lamb Chops</h5>
+                        <p class="card-text text-danger">Tender lamb chops marinated with herbs and spices.</p>
+                        <p class="card-text text-success">Price: ₹399</p>
+                        <button class="btn btn-add" onclick="addToCart('Lamb Chops')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 7: Seafood Paella -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsM4tx41XGYEWIwe-J0o_Ih2irlauVVfBHPg&s" class="card-img-top" alt="Seafood Paella" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Seafood Paella</h5>
+                        <p class="card-text text-danger">A vibrant mix of seafood and saffron rice.</p>
+                        <p class="card-text text-success">Price: ₹380</p>
+                        <button class="btn btn-add" onclick="addToCart('Seafood Paella')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 8: Chicken Parmesan -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60" class="card-img-top" alt="Chicken Parmesan" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Chicken Parmesan</h5>
+                        <p class="card-text text-danger">Breaded chicken topped with marinara and cheese.</p>
+                        <p class="card-text text-success">Price: ₹370</p>
+                        <button class="btn btn-add" onclick="addToCart('Chicken Parmesan')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Item 9: Spaghetti Bolognese -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://veganonboard.com/wp-content/uploads/2021/05/vegan-spaghetti-bolognese-square-480x270.jpeg" class="card-img-top" alt="Spaghetti Bolognese" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Spaghetti Bolognese</h5>
+                        <p class="card-text text-danger">Classic Italian pasta with rich meat sauce.</p>
+                        <p class="card-text text-success">Price: ₹320</p>
+                        <button class="btn btn-add" onclick="addToCart('Spaghetti Bolognese')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+      <!-- Seasonal Tab Pane (9 items) -->
+      <div class="tab-pane fade" id="seasonal" role="tabpanel" aria-labelledby="seasonal-tab">
+        <div class="row my-4">
+          <!-- Seasonal Item 1: Pumpkin Soup -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWCTgIwsQibthiFDqRf8b-uVzwMmPdOPP_Ag&s"
+                class="card-img-top" alt="Pumpkin Soup" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Pumpkin Soup</h5>
+                <p class="card-text text-danger">A warm soup made with fresh pumpkins and spices.</p>
+                <p class="card-text"><strong>Price: ₹250</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Pumpkin Soup')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 2: Summer Salad -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_guClhx8QMCWATGfKiKfwaz-BRLW7OVsTQ&s"
+                class="card-img-top" alt="Summer Salad" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Summer Salad</h5>
+                <p class="card-text text-danger">A refreshing salad with seasonal fruits and greens.</p>
+                <p class="card-text"><strong>Price: ₹320</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Summer Salad')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 3: Winter Stew -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4QLlhXSxp5SN1vsAraio1sVWfa1U2XLpeHA&s"
+                class="card-img-top" alt="Winter Stew" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Winter Stew</h5>
+                <p class="card-text text-danger">A hearty stew featuring root vegetables and tender meat.</p>
+                <p class="card-text"><strong>Price: ₹380</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Winter Stew')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 4: Tomato Basil Soup -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWSITPs7dEu1FLyZnSPa7zTX5YsyKGlm9ohA&s"
+                class="card-img-top" alt="Tomato Basil Soup" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Tomato Basil Soup</h5>
+                <p class="card-text text-danger">A smooth blend of tomatoes and fresh basil.</p>
+                <p class="card-text"><strong>Price: ₹270</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Tomato Basil Soup')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 5: Spring Salad -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.thekitcheneer.com/wp-content/uploads/2022/04/Simple-Green-Spring-Salad.jpg"
+                class="card-img-top" alt="Spring Salad" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Spring Salad</h5>
+                <p class="card-text text-danger">A mix of fresh greens and seasonal vegetables.</p>
+                <p class="card-text"><strong>Price: ₹290</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Spring Salad')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 6: Fall Casserole -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+                class="card-img-top" alt="Fall Casserole" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Fall Casserole</h5>
+                <p class="card-text text-danger">Comfort food with autumn flavors and hearty ingredients.</p>
+                <p class="card-text"><strong>Price: ₹350</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Fall Casserole')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 7: Harvest Pie -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://www.davidlebovitz.com/wp-content/uploads/2012/09/harvest-tart-2.jpg"
+                class="card-img-top" alt="Harvest Pie" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Harvest Pie</h5>
+                <p class="card-text text-danger">A seasonal pie filled with mixed vegetables.</p>
+                <p class="card-text"><strong>Price: ₹300</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Harvest Pie')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 8: Citrus Salad -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://godairyfree.org/wp-content/uploads/2007/05/pics-citrus-salad-feature.jpg"
+                class="card-img-top" alt="Citrus Salad" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Citrus Salad</h5>
+                <p class="card-text text-danger">A refreshing salad with a mix of citrus fruits.</p>
+                <p class="card-text"><strong>Price: ₹260</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Citrus Salad')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <!-- Seasonal Item 9: Grilled Veggie Platter -->
+          <div class="col-md-4">
+            <div class="card">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS1c-_kxZFRHWfpRB-ZeFex6XiNJ1eftsZ5Q&s"
+                class="card-img-top" alt="Grilled Veggie Platter" />
+              <div class="card-body">
+                <h5 class="card-title text-primary">Grilled Veggie Platter</h5>
+                <p class="card-text text-danger">A selection of seasonal grilled vegetables.</p>
+                <p class="card-text"><strong>Price: ₹390</strong></p>
+                <button class="btn btn-add" onclick="addToCart('Grilled Veggie Platter')">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Appetizers Tab Pane (9 items) -->
+      <div class="tab-pane fade" id="appetizers" role="tabpanel" aria-labelledby="appetizers-tab">
+        <div class="row my-4">
+            <!-- Appetizer Item 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://thehealthfulideas.com/wp-content/uploads/2021/08/Bruschetta-with-Mozzarella-SQUARE3.jpg" class="card-img-top" alt="Appetizer 1" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Bruschetta</h5>
+                        <p class="card-text text-danger">Toasted bread with tomato topping</p>
+                        <p class="card-text text-success">Price: ₹350</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 1')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRphnl6gZfpBTcc5UmNTOkuEUjMbHJl66_Kjw&s" class="card-img-top" alt="Appetizer 2" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Mozzarella Sticks</h5>
+                        <p class="card-text text-danger">Ftied cheese sticks with dipping sauce</p>
+                        <p class="card-text text-success">Price: ₹300</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 2')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFyOhpDfJoG-j-LLU-K1eB-LeVppji1C1KyA&s" class="card-img-top" alt="Appetizer 3" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Garlic Breadsticks</h5>
+                        <p class="card-text text-danger">Breadsticks served with marinara sauce</p>
+                        <p class="card-text text-success">Price: ₹280</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 3')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 4 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0uKWXWG9yDS3Y6Y6B6DaJkGSZUvTVsI2pkw&s" class="card-img-top" alt="Appetizer 4" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Stuffed Mushrooms </h5>
+                        <p class="card-text text-danger">Mushrooms filled with cheese and herbs</p>
+                        <p class="card-text text-success">Price: ₹320</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 4')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 5 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDRh5wsn0hag8TPn3oNGYV4J3Ou4w_bfHiJg&s" class="card-img-top" alt="Appetizer 5" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Spring Rolls</h5>
+                        <p class="card-text text-danger">Crispy roll with vegetable or meat filling </p>
+                        <p class="card-text text-success">Price: ₹250</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 5')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 6 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPgHwos9yHuvzVcSCNk3vGWjEAKNBj30gAZw&s" class="card-img-top" alt="Appetizer 6" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Deviled Eggs</h5>
+                        <p class="card-text text-danger">Stuffed boliled eggs with sesoned yolk filling </p>
+                        <p class="card-text text-success">Price: ₹370</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 6')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 7 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXMaeFP5EZ9YsmMhLkAT-J_Ai9qTQFxIPJYA&s" class="card-img-top" alt="Appetizer 7" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Shrimp Cocktail</h5>
+                        <p class="card-text text-danger">Chilled shrimp with cocktail sauce</p>
+                        <p class="card-text text-success">Price: ₹290</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 7')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 8 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2-2Unlrc48XOIZTlSORjDwiaHM7y8Mhirqg&s" class="card-img-top" alt="Appetizer 8" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Caprese Skewers</h5>
+                        <p class="card-text text-danger">Tomato,mozzarella and basil on skewers</p>
+                        <p class="card-text text-success">Price: ₹380</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 8')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizer Item 9 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGM7pdRISLHhn49Z685EXydDw2PbhtDMqe4g&s" class="card-img-top" alt="Appetizer 9" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Chessy Garlic Bread</h5>
+                        <p class="card-text text-danger">Baked bread with cheese topping</p>
+                        <p class="card-text text-success">Price: ₹340</p>
+                        <button class="btn btn-add" onclick="addToCart('Appetizer 9')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+      <!-- South Indian Dish Tab Pane (9 items) -->
+      <div class="tab-pane fade" id="southindian" role="tabpanel" aria-labelledby="southindian-tab">
+        <div class="row my-4">
+            <!-- South Indian Item 1 - Idli Sambar -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSezKeOLjAziPFRjx1Dr3CnpUDvnZwk_vAovw&s" class="card-img-top" alt="Idli Sambar" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Idli Sambar</h5>
+                        <p class="card-text text-danger">Soft and fluffy idlis served with aromatic sambar and coconut chutney.</p>
+                        <p class="card-text"><strong>Price: ₹120</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Idli Sambar')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 2 - Masala Dosa -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvLeIdfX6zQ3wL_iJUqJMNwOM-NThwM9Hq3w&s" class="card-img-top" alt="Masala Dosa" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Masala Dosa</h5>
+                        <p class="card-text text-danger">Crispy dosa filled with flavorful potato masala, served with chutney and sambar.</p>
+                        <p class="card-text"><strong>Price: ₹150</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Masala Dosa')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 3 - Medu Vada -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXIw7kY5tkhge-OsWWGpSlJzXgFMgGnxSq6A&s" class="card-img-top" alt="Medu Vada" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Medu Vada</h5>
+                        <p class="card-text text-danger">Crispy and savory deep-fried lentil donuts, perfect with chutney and sambar.</p>
+                        <p class="card-text"><strong>Price: ₹100</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Medu Vada')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 4 - Pongal -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTXpOmCZ-Q5_13p5CSaMieYMa2doGGxqSgXg&s" class="card-img-top" alt="Pongal" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Pongal</h5>
+                        <p class="card-text text-danger">A traditional South Indian dish made with rice, lentils, and ghee, seasoned with black pepper and cumin.</p>
+                        <p class="card-text"><strong>Price: ₹140</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Pongal')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 5 - Lemon Rice -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Tgj36nY3jU_UKVtyMw_099iztuiqZZK7Hg&s" class="card-img-top" alt="Lemon Rice" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Lemon Rice</h5>
+                        <p class="card-text text-danger">Zesty and flavorful rice dish infused with fresh lemon juice and tempered with mustard seeds.</p>
+                        <p class="card-text"><strong>Price: ₹130</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Lemon Rice')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 6 - Kerala Parotta -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjY5JyzjQHM3jT80N05wg73QR0ekqHU7psrA&s" class="card-img-top" alt="Kerala Parotta" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Kerala Parotta</h5>
+                        <p class="card-text text-danger">Layered, flaky flatbread from Kerala, best enjoyed with spicy curries.</p>
+                        <p class="card-text"><strong>Price: ₹80</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Kerala Parotta')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 7 - Chettinad Chicken Curry -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTStKFJLTOBm4ENne_TtXtz8o5R8Z7yoEggQg&s" class="card-img-top" alt="Chettinad Chicken Curry" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Chettinad Chicken Curry</h5>
+                        <p class="card-text text-danger">Spicy and flavorful Tamil Nadu-style chicken curry with aromatic spices.</p>
+                        <p class="card-text"><strong>Price: ₹350</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Chettinad Chicken Curry')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 8 - Andhra Pesarattu -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS82b9TTN-9tuPhYuIGobG0_IIqkbwXW2JdPQ&s" class="card-img-top" alt="Andhra Pesarattu" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Andhra Pesarattu</h5>
+                        <p class="card-text text-danger">Crispy green gram dosa from Andhra Pradesh, usually served with ginger chutney.</p>
+                        <p class="card-text"><strong>Price: ₹160</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Andhra Pesarattu')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <!-- South Indian Item 9 - Payasam -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFzbH2xtqetxBn7zP3HWbDlOKFc_F4yGAyJg&s" class="card-img-top" alt="Payasam" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Payasam</h5>
+                        <p class="card-text text-danger">A rich South Indian dessert made with milk, jaggery, and nuts, flavored with cardamom.</p>
+                        <p class="card-text"><strong>Price: ₹110</strong></p>
+                        <button class="btn btn-add" onclick="addToCart('Payasam')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+      <!-- Dessert Tab Pane (9 items) -->
+      <div class="tab-pane fade" id="dessert" role="tabpanel" aria-labelledby="dessert-tab">
+        <div class="row my-4">
+            <!-- Dessert Items -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwvHaIOV0b1awoY71O0a9KzCgrduE2VxfNEQ&s" class="card-img-top" alt="Chocolate Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Chocolate Cake</h5>
+                        <p class="card-text text-danger">Rich and moist cake with decadent chocolate frosting.</p>
+                        <p class="card-text text-success">Price: ₹350</p>
+                        <button class="btn btn-add" onclick="addToCart('Chocolate Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFHCaGcE4jsxwmWGuHL8iuRLWHYQ6v2VKwVA&s" class="card-img-top" alt="Cheesecake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Cheesecake</h5>
+                        <p class="card-text text-danger">Creamy cheesecake with a buttery graham cracker crust.</p>
+                        <p class="card-text text-success">Price: ₹370</p>
+                        <button class="btn btn-add" onclick="addToCart('Cheesecake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrf0_qsC_nH4V_HOipTcccTtZVz43351alDg&s" class="card-img-top" alt="Cupcake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Cupcake</h5>
+                        <p class="card-text text-danger">Moist cupcake with a swirl of creamy frosting.</p>
+                        <p class="card-text text-success">Price: ₹120</p>
+                        <button class="btn btn-add" onclick="addToCart('Cupcake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuZLBC8sSokhiPVtw27CM2-GaOmhNaOjTh1g&s" class="card-img-top" alt="Red Velvet Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Red Velvet Cake</h5>
+                        <p class="card-text text-danger">Classic red velvet cake with cream cheese frosting.</p>
+                        <p class="card-text text-success">Price: ₹380</p>
+                        <button class="btn btn-add" onclick="addToCart('Red Velvet Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX6ybCCfDWb0XaeLhBGx_oTxtZmXxpWJlKbg&s" class="card-img-top" alt="Carrot Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Carrot Cake</h5>
+                        <p class="card-text text-danger">Moist carrot cake with a rich cream cheese frosting.</p>
+                        <p class="card-text text-success">Price: ₹340</p>
+                        <button class="btn btn-add" onclick="addToCart('Carrot Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7pPcNl7zG8JjlI1K7WgIxjMX1jQDawMKHw&s" class="card-img-top" alt="Vanilla Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Vanilla Cake</h5>
+                        <p class="card-text text-danger">Light and fluffy vanilla cake with a hint of almond.</p>
+                        <p class="card-text text-success">Price: ₹330</p>
+                        <button class="btn btn-add" onclick="addToCart('Vanilla Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC79306Iv1knqJrFKO90ximr2tFBMAlaRUnw&s" class="card-img-top" alt="Strawberry Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Strawberry Cake</h5>
+                        <p class="card-text text-danger">Fresh strawberry cake with whipped cream topping.</p>
+                        <p class="card-text text-success">Price: ₹360</p>
+                        <button class="btn btn-add" onclick="addToCart('Strawberry Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRlFFb9vBVWwSaDpBRIXm_dIqlUOgjvAPSrg&s" class="card-img-top" alt="Black Forest Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Black Forest Cake</h5>
+                        <p class="card-text text-danger">Decadent cake with cherries and chocolate shavings.</p>
+                        <p class="card-text text-success">Price: ₹390</p>
+                        <button class="btn btn-add" onclick="addToCart('Black Forest Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfmBeU8HI_JUZbSeiz19KfiegsL-x8laisg&s" class="card-img-top" alt="Lava Cake" />
+                    <div class="card-body">
+                        <h5 class="card-title text-primary">Lava Cake</h5>
+                        <p class="card-text text-danger">Warm chocolate cake with a gooey center.</p>
+                        <p class="card-text text-success">Price: ₹390</p>
+                        <button class="btn btn-add" onclick="addToCart('Lava Cake')">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-pane fade" id="North indian dish" role="tabpanel" aria-labelledby="dessert-tab">
+      <div class="row my-4">
+          <!-- Dessert Items -->
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwvHaIOV0b1awoY71O0a9KzCgrduE2VxfNEQ&s" class="card-img-top" alt="Chocolate Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Chocolate Cake</h5>
+                      <p class="card-text text-danger">Rich and moist cake with decadent chocolate frosting.</p>
+                      <p class="card-text text-success">Price: ₹350</p>
+                      <button class="btn btn-add" onclick="addToCart('Chocolate Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFHCaGcE4jsxwmWGuHL8iuRLWHYQ6v2VKwVA&s" class="card-img-top" alt="Cheesecake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Cheesecake</h5>
+                      <p class="card-text text-danger">Creamy cheesecake with a buttery graham cracker crust.</p>
+                      <p class="card-text text-success">Price: ₹370</p>
+                      <button class="btn btn-add" onclick="addToCart('Cheesecake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrf0_qsC_nH4V_HOipTcccTtZVz43351alDg&s" class="card-img-top" alt="Cupcake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Cupcake</h5>
+                      <p class="card-text text-danger">Moist cupcake with a swirl of creamy frosting.</p>
+                      <p class="card-text text-success">Price: ₹120</p>
+                      <button class="btn btn-add" onclick="addToCart('Cupcake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuZLBC8sSokhiPVtw27CM2-GaOmhNaOjTh1g&s" class="card-img-top" alt="Red Velvet Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Red Velvet Cake</h5>
+                      <p class="card-text text-danger">Classic red velvet cake with cream cheese frosting.</p>
+                      <p class="card-text text-success">Price: ₹380</p>
+                      <button class="btn btn-add" onclick="addToCart('Red Velvet Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX6ybCCfDWb0XaeLhBGx_oTxtZmXxpWJlKbg&s" class="card-img-top" alt="Carrot Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Carrot Cake</h5>
+                      <p class="card-text text-danger">Moist carrot cake with a rich cream cheese frosting.</p>
+                      <p class="card-text text-success">Price: ₹340</p>
+                      <button class="btn btn-add" onclick="addToCart('Carrot Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz7pPcNl7zG8JjlI1K7WgIxjMX1jQDawMKHw&s" class="card-img-top" alt="Vanilla Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Vanilla Cake</h5>
+                      <p class="card-text text-danger">Light and fluffy vanilla cake with a hint of almond.</p>
+                      <p class="card-text text-success">Price: ₹330</p>
+                      <button class="btn btn-add" onclick="addToCart('Vanilla Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC79306Iv1knqJrFKO90ximr2tFBMAlaRUnw&s" class="card-img-top" alt="Strawberry Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Strawberry Cake</h5>
+                      <p class="card-text text-danger">Fresh strawberry cake with whipped cream topping.</p>
+                      <p class="card-text text-success">Price: ₹360</p>
+                      <button class="btn btn-add" onclick="addToCart('Strawberry Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRlFFb9vBVWwSaDpBRIXm_dIqlUOgjvAPSrg&s" class="card-img-top" alt="Black Forest Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Black Forest Cake</h5>
+                      <p class="card-text text-danger">Decadent cake with cherries and chocolate shavings.</p>
+                      <p class="card-text text-success">Price: ₹390</p>
+                      <button class="btn btn-add" onclick="addToCart('Black Forest Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+          <div class="col-md-4">
+              <div class="card">
+                  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdfmBeU8HI_JUZbSeiz19KfiegsL-x8laisg&s" class="card-img-top" alt="Lava Cake" />
+                  <div class="card-body">
+                      <h5 class="card-title text-primary">Lava Cake</h5>
+                      <p class="card-text text-danger">Warm chocolate cake with a gooey center.</p>
+                      <p class="card-text text-success">Price: ₹390</p>
+                      <button class="btn btn-add" onclick="addToCart('Lava Cake')">Add to Cart</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+    
+  </section>
+
+  <!-- Custom Alert Box -->
+  <div id="alertBox" class="custom-alert">Item added to cart!</div>
+
+  <!-- Footer -->
+  <footer class="text-center py-4">
+    <p>&copy; 2025 Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"></script>
+
+  <!-- JavaScript to Handle Add to Cart Alert -->
+  <script>
+    function addToCart(item) {
+      var alertBox = document.getElementById("alertBox");
+      alertBox.textContent = item + " added to cart!";
+      alertBox.classList.add("show");
+      setTimeout(function () {
+        alertBox.classList.remove("show");
+      }, 2000);
+    }
+  </script>
+</body>
+</html>

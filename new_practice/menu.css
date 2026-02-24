@@ -1,0 +1,85 @@
+ /* General Body Styling */
+ body {
+    background-color: #f8f9fa;
+    font-family: Arial, sans-serif;
+  }
+   /* Navigation Bar */
+   .navbar {
+    background-color: #222;
+  }
+
+  .navbar-brand img {
+    border-radius: 50%;
+  }
+
+  .nav-link {
+    color: #fff !important;
+    transition: background-color 0.3s, color 0.3s;
+    padding: 8px 12px;
+    border-radius: 4px;
+  }
+
+  .nav-link:hover,
+  .nav-link.active {
+    background-color: #f0ad4e;
+    color: #222 !important;
+  }
+
+  /* Card Hover Transition */
+  .card {
+    border: none;
+    transition: transform 0.3s ease-in-out;
+    margin-bottom: 30px;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+
+  /* Set a fixed height for images to maintain uniform card sizes */
+  .card-img-top {
+    height: 200px;
+    object-fit: cover;
+  }
+
+  /* Custom Add-to-Cart Button with Black & Green Colors */
+  .btn-add {
+    background-color:WHITE;
+    color: black;
+    border: 2px solid black;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  .btn-add:hover {
+    background-color:orange;
+    color: #000;
+  }
+  .card-img-top {
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .card-img-top:hover {
+    transform: scale(1.1); 
+  }
+  
+
+  /* Custom Alert Box Styling */
+  .custom-alert {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color:#f8f9fa;
+    color: black;
+    padding: 15px 20px;
+    border: 2px solid orange;
+    border-radius: 5px;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    z-index: 1000;
+  }
+
+  .custom-alert.show {
+    display: block;
+    opacity: 1;
+  }
